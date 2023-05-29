@@ -9,14 +9,8 @@ Este archivo contiene el valor de la energía (Gw/h) producida por distintos med
 
 ![Captura de pantalla 2023-05-25 093548](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/17911fc9-2491-47af-8ce2-22b2f0a9a25e)
 
-Nuestro objetivo era crear un programa en el que de una manera sencilla se pudiese acceder a distintos datos de la red eléctrica española. Nuestro programa es capaz no solo de enseñarnos todos los datos que busquemos si no también de organizarlos de distintas maneras, ya sea por distintas generaciones e energía como por la fechas en la que esta fue consumida. Además hemos implementado un apartado por el cual el usuario puede ver las medias y desviaciones tipicas de las genercaiones de energia, ya sea hidroeléctrica, eólica...
-
-
-
-
-
 FUNCIONES IMPLEMENTADAS según las imágenes de salida por consola
-![captura menu principal](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/01d25fc6-92c4-41ab-af7f-802a937ab05d)
+
 
 En primer lugar lugar hemos usado los printf para que en pantalla se puedan leer las opciones del menú principal. A continuación, si escogemos la opción 1; ver datos completos, se podrán observar los valores de consumo de las distintas generaciones de energía. Ejecutándose el case 1. Además, con la creación de un nuevo archivo la lectura de los datos es más sencilla, añadiendo espacio entre cada numero. Esto se ha hecho mediante una función que nos ha permitido copiar el archivo original y así poder modificar esta copia.
 

@@ -1,6 +1,13 @@
 ¡Bienvenido a la wiki de a la tercera va la vencida!
 
+
 ![logo](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/d40f5e7b-d1ad-47f3-a936-5b9dfa40e49c)
+
+El principal uso del programa es la búsqueda de datos. Con un menú de selección completo el cual, mediante haber almacenado los datos de manera separada, tanto por filas como por columnas, es capaz de buscar con precisión el dato o datos deseados.
+
+El programa está basado en bucles y cadenas de caracteres. Además de diferentes estructuras que simplifican las distintas recogidas de datos. El programa además es capaz de generar dos variables estadísticas de cada generación de energía. La media y la varianza se han realizado a través de dos funciones independientes.
+
+Se ha añadido también un historial, el cual guarda cada respuesta obtenida en el programa. Se puede acceder a el mediante una opción en el menú principal. Los datos se imprimen en el historial al mismo tiempo que lo hacen por pantalla.
 
 Una vez que ya se sabe el objetivo del programa y el tema, esta guía servirá de ayuda para todas aquellas personas que sin ningún tipo de conocimiento de la informática sean capaces de ejecutar el programa paso a paso sin ningún problema. 
 Dicho esto, se procede a la explicación por puntos de la ejecución del programa.

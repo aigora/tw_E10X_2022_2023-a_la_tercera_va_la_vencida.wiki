@@ -1,40 +1,52 @@
 ¡Bienvenido a la wiki de a la tercera va la vencida!
 
-![1684999634802](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/370b6d00-5f36-4a99-acaa-bd7adbfba9fd)
+![logo](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/d40f5e7b-d1ad-47f3-a936-5b9dfa40e49c)
 
-Este trabajo trata de leer un archivo .cbp extraído de La página web de Red Eléctrica Española, la empresa gestora de la red de transporte de
-energía en España.
+Una vez que ya se sabe el objetivo del programa y el tema, esta guía servirá de ayuda para todas aquellas personas que sin ningún tipo de conocimiento de la informática sean capaces de ejecutar el programa paso a paso sin ningún problema. 
+Dicho esto, se procede a la explicación por puntos de la ejecución del programa.
+1.	Abre un editor de texto y copia el código del programa en un nuevo archivo con la extensión “c”. Por ejemplo, puedes nombrarlo “A_la_tercera_va_la_vencida.c”.
+2.	Guarda el archivo en una ubicación conveniente en tu ordenador.
+3.	Abre un compilador de C en tu ordenador. Algunos compiladores populares son GCC, Clang, Visual studio, Code Blocks, etc. 
+4.	Crea un nuevo proyecto o archivo en el compilador, 
+5.	Importa el archivo “A_la_tercera_va_la_vencida” que guardaste en el paso 2. Esto puede variar dependiendo del compilador, pero generalmente hay una opción para importar o abrir archivos.
+6.	Compila El código. En el compilador, busca una opción para compilar o construir el proyecto. Algunos compiladores también pueden requerir que las opciones de compilación sean específicas, como el estándar de C. Asegúrese de configurar las opciones de compilación según sea necesario. 
+7.	Una vez que el código se haya compilado sin errores busca una opción para ejecutar el programa. Esto generalmente se denomina ejecutar, run o un símbolo de reproducción. 
+8.	Se abre una ventana de línea de comando o consola donde se muestra la salida del programa. Interactúa con el programa siguiendo las instrucciones que se muestran en la consola.
+Una vez hecho estos pasos y con el programa ya ejecutado aparecerá un menú principal donde deberás elegir una serie de opciones y según esas opciones te aparecerá en la pantalla más datos.
+Al ejecutar el programa lo primero que imprime por pantalla es el menú principal tal que así:
 
-Este archivo contiene el valor de la energía (Gw/h) producida por distintos medios en el año 2021 y 2022. El programa te da distintas opciones a través de un menú.
-
-![Captura de pantalla 2023-05-25 093548](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/17911fc9-2491-47af-8ce2-22b2f0a9a25e)
-
-FUNCIONES IMPLEMENTADAS según las imágenes de salida por consola
-
-
-En primer lugar lugar hemos usado los printf para que en pantalla se puedan leer las opciones del menú principal. A continuación, si escogemos la opción 1; ver datos completos, se podrán observar los valores de consumo de las distintas generaciones de energía. Ejecutándose el case 1. Además, con la creación de un nuevo archivo la lectura de los datos es más sencilla, añadiendo espacio entre cada numero. Esto se ha hecho mediante una función que nos ha permitido copiar el archivo original y así poder modificar esta copia.
-
-
-![captura de todos los datos](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/67a8570e-e4e9-44d7-8b71-e0ceef1a8139)
-
-
-
-Para lograr esto hemos creado un void llamado mostrardatoscompletos acompañado de un fichero en el que se almacenan todos los datos.
-Si seleccionamos la opción 2 se ejecuara el case 2, creado para la búsqueda de datos, se abrirá un submenú para para escoger la búsqueda que deseamos realizar.
-
-![captura submenu](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/44ff7635-adb8-443a-8f3f-954b3d7999b2)
+ 
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/9497374c-dd17-43f0-a6b3-533aceaf0123)
 
 
-En este caso hemos hecho un void menubusqueda con sus printf para indicar las opciones posibles.
-En el caso de que se realice una búsqueda por fechas se dará la opción de escoger el año y mediante un scanf el programa lo leerá y lo mismo al escoger el mes. A continuación según los datos que haya introducido el usuario el programa habrira parte del archivo de los datos para que salgan en pantalla los datos deseados. Para esto hemos utilizado funciones el tipo if else y file=fopen para los ficheros, además del tipo for y while
-Por otra parte si deseamos buscar por energías existe un void llamado mostrar energías para que salgan todas las opciones de estas. En otro caso si escogemos la búsqueda por fecha y energía la ejecución será la misma que en la búsqueda por fecha añadiendo que se dará la opción de ver solo los datos de la energía deseada. Para esto también usamos los fopen y los fclose para abrir y cerrar los archivos.
-
-A continuación si seleccionamos la opción 3 del menú, estadísticas del archivo, podremos ver que que se nos dará la opción de calcular la media o la desviación típica
+ Ahora seleccionaríamos cualquiera de las opciones, por ejemplo, escribimos en el teclado el numero para visualizar: “ Ver datos completos”.
 
 
-![captura media ](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/4105868c-14eb-4e97-8b14-77d56313ad43)
+ 
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/fb32caf9-d233-46c9-8cce-d61ea07478db)
 
 
-En el caso de la media hemos creado un programa para calcularla diviendo el sumatorio de las energías entre la dimensión total de estas. Para ello hemos utilizado floats y un for para los sumatorios.  En el caso de la desviación típica también hemos aplicado funciones del tipo double e if
 
-Para la opción 4 el programa nos mostrara el historial de las búsquedas que hemos realizado.
+Si cerramos el programa y volvemos al menú principal seleccionamos la opción 2.
+
+ 
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/c893553f-09b9-4d80-8bec-ff88e8263168)
+
+
+Y así sucesivamente con cada punto del menú.
+El 3, “Estadsiticas del archivo”.
+
+ 
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/c9304b56-a687-4cb9-9700-37c9b3ab8e8c)
+
+
+El 4 saldria en pantalla las opciones que has elegido con sus resultados corresponidentes. Y por ultimo la 5, “Cerrar el programa”. Se cerraría la ventana de línea de comando.
+En la siguente captura tendríamos un ejemplo de en el q ya hemos seleccionado varias opciones.
+
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/3e434cf6-3dab-4644-8b1d-25e176626a4d)
+
+Como se puede comprobar en la primera línea te piden el tipo de búsqueda que deseas, nosotros introducimos por teclado la 3, “Fecha y Energía”. Posteriormente te pide elegir el año y el mes y por último te salen una serie de valores en función de la energía y en función del año y del mes. Si solo hubiéramos elegido la opción 2, “energía” saldría esto:
+
+![image](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/79969611/7dbe01d6-ac48-4e48-a9dc-cb110f5bbb51)
+
+Con esto concluiríamos la explicación de cómo abrir un determinado programa a través de un compilador sin que te de errores de compilación o ejecución y los pasos que hay que seguir cuando ejecutas el programa.

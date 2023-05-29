@@ -5,6 +5,8 @@
 
 El principal uso del programa es la búsqueda de datos. Con un menú de selección completo el cual, mediante haber almacenado los datos de manera separada, tanto por filas como por columnas, es capaz de buscar con precisión el dato o datos deseados.
 
+Esto se realiza mediante la lectura de archivos .csv abiertos desde distintos ficheros dentro del programa.
+
 El programa está basado en bucles y cadenas de caracteres. Además de diferentes estructuras que simplifican las distintas recogidas de datos. El programa además es capaz de generar dos variables estadísticas de cada generación de energía. La media y la varianza se han realizado a través de dos funciones independientes.
 
 Se ha añadido también un historial, el cual guarda cada respuesta obtenida en el programa. Se puede acceder a el mediante una opción en el menú principal. Los datos se imprimen en el historial al mismo tiempo que lo hacen por pantalla.

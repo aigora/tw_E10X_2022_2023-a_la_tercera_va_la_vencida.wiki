@@ -7,7 +7,7 @@ Nuestro objetivo era crear un programa en el que de una manera sencilla se pudie
 FUNCIONES IMPLEMENTADAS según las imágenes de salida por consola
 ![captura menu principal](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/01d25fc6-92c4-41ab-af7f-802a937ab05d)
 
-En primer lugar lugar hemos usado los printf para que en pantalla se puedan leer las opciones del menú principal. A continuación, si escogemos la opción 1; ver datos completos, se podrán observar los valores de consumo de las distintas generaciones de energía. Ejecutandose el case 1
+En primer lugar lugar hemos usado los printf para que en pantalla se puedan leer las opciones del menú principal. A continuación, si escogemos la opción 1; ver datos completos, se podrán observar los valores de consumo de las distintas generaciones de energía. Ejecutándose el case 1. Además, con la creación de un nuevo archivo la lectura de los datos es más sencilla, añadiendo espacio entre cada numero. Esto se ha hecho mediante una función que nos ha permitido copiar el archivo original y así poder modificar esta copia.
 
 
 ![captura de todos los datos](https://github.com/aigora/tw_E10X_2022_2023-a_la_tercera_va_la_vencida/assets/99815992/67a8570e-e4e9-44d7-8b71-e0ceef1a8139)
